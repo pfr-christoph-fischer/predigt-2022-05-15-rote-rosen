@@ -9,9 +9,9 @@ occasion: Kantate
 summary: "\"Für mich soll's rote Rosen regnen\" -- das ist es nicht, was wir unseren Konfis wünschen. Wir hoffen vielmehr, dass in ihrem eigenen Leben etwas aufblüht. Wunderschöne Knospen hat Gott dazu schon angelegt. Mögen sie wachsen, verwurzelt im Glauben, genährt durch den Kontakt mit Gott, geschützt durch den Rahmen, den er gibt. Begleitet und umgeben vom besten Gärtner, den es gibt: Mögen sie wachsen und blühen."
 source: pfarrplaner
 source_id: "282@www.pfarrplaner.de"
-cover: cover.jpg
+cover: rote-rosen.jpg
 cover_alt: "Titelbild zur Predigt \"Rote Rosen\"."
-audio: audio.mp3
+audio: rote-rosen.mp3
 audio_duration: "10:45"
 note: "Diese Predigt habe ich gemeinsam mit meinen Kollegen, Pfarrer Gottfried Engele und Vikarin Lydia Holm, gehalten. Zu Beginn erklangen der Anfang von Hildegard Knefs \"Für mich soll's rote Rosen regnen\"."
 final_note: "Zur Musik am Ende der Predigt haben wir Rosenblätter auf die Konfirmand:innen geworfen, so dass es tatsächlich \"Rosen regnete\"."
